@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Love Display banner" width="100%"></p>
+<p align="center"><img src="banner%20(2).svg" alt="Love Display banner" width="100%"></p>
 
 An animated love-themed text display for Arduino Uno. The music plays on a laptop, and the OLED shows the words in time with it.
 
